@@ -1,4 +1,4 @@
-# 3D: FRACTALS
+# Sierpinski pyramid
 
 A Blender add-on that lets the user generate Sierpinski pyramid 3D fractals at chosen resolutions.
 
@@ -58,7 +58,7 @@ This would significantly increase the performance of the program, but the large 
   
 Due to the fact that I couldn't get object duplication to work properly, due to the high vertex count already setting a limit on the recursion level and due to time constraints I have decided not to go back and rework the program using these improvements.
 
-# 3D: GENERATING OBJECTS
+# Dodecahedron fractal
 
 A Blender add-on that lets the user generate 3D dodecahedron fractals at chosen resolutions.
 
