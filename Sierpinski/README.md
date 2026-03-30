@@ -1,4 +1,4 @@
-# 3D: FRACTALS
+# Sierpinski pyramid
 
 A Blender add-on that lets the user generate Sierpinski pyramid 3D fractals at chosen resolutions.
 
