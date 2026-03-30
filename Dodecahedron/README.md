@@ -1,4 +1,4 @@
-# 3D: GENERATING OBJECTS
+# Dodecahedron fractal
 
 A Blender add-on that lets the user generate 3D dodecahedron fractals at chosen resolutions.
 
